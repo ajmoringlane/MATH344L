@@ -27,7 +27,7 @@ def rank_k(U, s, Vt, k):
     return U[:, :k] @ np.diag(s[:k]) @ Vt[:k, :]
 
 
-def iterative_svd_predict(R, k, n_iter=10):
+def iterative_svd_predict(R, k, n_iter=15):
     known = ~np.isnan(R)
     B = baseline_matrix(R)
     X = np.where(known, R - B, 0.0)
