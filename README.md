@@ -40,7 +40,7 @@ Open any notebook in `notebooks/`, click "Open in Colab", then Runtime -> Run al
 - C. Eckart and G. Young (1936), The approximation of one matrix by another of lower rank, Psychometrika 1, 211-218.
 
 ## Use of AI tools
-[Honest and specific: which tools, for what.]
+AI Tools were used to clear up issues with python. | Also used to test our work to ensure it was correct
 
 ## About
 Anthony Moringlane and Tyler Zolkos, MATH 344L, University of South Carolina, Fall 2026.
